@@ -6,7 +6,15 @@ const projectRoot = fileURLToPath(new URL("../", import.meta.url));
 const outputDirectory = path.join(projectRoot, "dist");
 
 await mkdir(outputDirectory, { recursive: true });
-for (const name of ["index.html", "assets", "css", "js"]) {
+for (const name of [
+  "index.html",
+  "robots.txt",
+  "sitemap.xml",
+  "llms.txt",
+  "assets",
+  "css",
+  "js",
+]) {
   await cp(path.join(projectRoot, name), path.join(outputDirectory, name), {
     recursive: true,
     force: true,

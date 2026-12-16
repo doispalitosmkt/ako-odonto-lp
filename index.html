@@ -78,37 +78,263 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Dentist",
-        "name": "AKO ODONTO",
-        "url": "https://akoodonto.com/",
-        "telephone": "+5511966385267",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Rua Tobias Asser, 12",
-          "addressLocality": "São Paulo",
-          "addressRegion": "SP",
-          "postalCode": "08430-050",
-          "addressCountry": "BR"
-        },
-        "areaServed": ["Itaquera", "Guaianases", "Jardim Santa Terezinha"],
-        "openingHoursSpecification": [
+        "@graph": [
           {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday"
+            "@type": [
+              "Organization",
+              "Dentist"
             ],
-            "opens": "09:00",
-            "closes": "18:00"
+            "@id": "https://akoodonto.com/#organization",
+            "name": "AKO ODONTO",
+            "url": "https://akoodonto.com/",
+            "telephone": "+55 11 96638-5267",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Rua Tobias Asser, 12",
+              "addressLocality": "São Paulo",
+              "addressRegion": "SP",
+              "postalCode": "08430-050",
+              "addressCountry": "BR"
+            },
+            "areaServed": [
+              "Itaquera",
+              "Guaianases",
+              "Jardim Santa Terezinha"
+            ],
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday"
+                ],
+                "opens": "09:00",
+                "closes": "18:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "09:00",
+                "closes": "13:00"
+              }
+            ],
+            "image": "https://lp.akoodonto.com/assets/img/og-dra-elza.png",
+            "foundingDate": "1995",
+            "hasMap": "https://www.google.com/maps/dir/?api=1&destination=AKO+ODONTO%2C+Rua+Tobias+Asser+12%2C+Jardim+Santa+Terezinha%2C+Sao+Paulo",
+            "sameAs": [
+              "https://instagram.com/ako.odonto"
+            ],
+            "employee": {
+              "@type": "Person",
+              "name": "Dra. Elza Nara",
+              "jobTitle": "Dentista",
+              "hasCredential": {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "Registro profissional",
+                "name": "CRO-SP 72998"
+              }
+            }
           },
           {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "Saturday",
-            "opens": "09:00",
-            "closes": "13:00"
+            "@type": "WebSite",
+            "@id": "https://lp.akoodonto.com/#website",
+            "url": "https://lp.akoodonto.com/",
+            "name": "AKO ODONTO",
+            "inLanguage": "pt-BR",
+            "publisher": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-1",
+            "name": "Limpeza e Prevenção",
+            "serviceType": "Limpeza e Prevenção",
+            "description": "Profilaxia, limpeza profissional e orientação de higiene para prevenir problemas.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-2",
+            "name": "Tratamento de Canal",
+            "serviceType": "Tratamento de Canal",
+            "description": "Cuidado com a infecção dentro do dente, com técnica e anestesia focadas no seu conforto.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-3",
+            "name": "Tratamento para Mau Hálito",
+            "serviceType": "Tratamento para Mau Hálito",
+            "description": "Diagnóstico e tratamento das causas do mau hálito.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-4",
+            "name": "Extração de Siso",
+            "serviceType": "Extração de Siso",
+            "description": "Avaliação e remoção dos sisos inclusos ou que causam problemas.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-5",
+            "name": "Cirurgia Oral",
+            "serviceType": "Cirurgia Oral",
+            "description": "Extrações, biópsias e frenectomias, com indicação e planejamento individual.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-6",
+            "name": "Restaurações Dentárias",
+            "serviceType": "Restaurações Dentárias",
+            "description": "Obturações e reconstruções para tratar cáries e dentes fraturados.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-7",
+            "name": "Implantes Dentários",
+            "serviceType": "Implantes Dentários",
+            "description": "Reposição de dentes perdidos com implantes, conforme o planejamento do seu caso.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-8",
+            "name": "Prótese Dentária",
+            "serviceType": "Prótese Dentária",
+            "description": "Próteses fixas e removíveis para devolver função e completar o sorriso.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-9",
+            "name": "Placa de Bruxismo",
+            "serviceType": "Placa de Bruxismo",
+            "description": "Proteção para os dentes de quem range ou aperta durante o sono.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-10",
+            "name": "Clareamento Dental",
+            "serviceType": "Clareamento Dental",
+            "description": "Clareamento profissional para melhorar a cor do sorriso.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-11",
+            "name": "Lentes de Contato Dental",
+            "serviceType": "Lentes de Contato Dental",
+            "description": "Facetas de porcelana finas para harmonizar a forma e a aparência dos dentes.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-12",
+            "name": "Aparelhos Ortodônticos",
+            "serviceType": "Aparelhos Ortodônticos",
+            "description": "Correção do alinhamento com aparelhos ou alinhadores transparentes.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://lp.akoodonto.com/#servico-13",
+            "name": "Estética Facial",
+            "serviceType": "Estética Facial",
+            "description": "Preenchimentos para harmonizar a região do sorriso, conforme avaliação.",
+            "provider": {
+              "@id": "https://akoodonto.com/#organization"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://lp.akoodonto.com/#faq",
+            "inLanguage": "pt-BR",
+            "isPartOf": {
+              "@id": "https://lp.akoodonto.com/#website"
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Não sei qual tratamento preciso. Por onde começar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Comece por uma avaliação. Você conta o que está incomodando, a equipe examina o seu caso e explica as opções. Não é preciso chegar com um tratamento escolhido."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Tenho medo de dentista. Posso falar sobre isso?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sim. Conte esse receio desde o primeiro contato. Explicamos cada etapa, tiramos suas dúvidas e respeitamos seu ritmo, com foco em conforto e acolhimento."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Qual é a diferença entre implante e prótese?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "São possibilidades diferentes para substituir dentes. A escolha depende da avaliação, da sua saúde bucal e das suas necessidades. A equipe explica as alternativas e o planejamento indicado para você."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quanto custa e como funciona o pagamento?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "O valor varia conforme o caso e o plano de tratamento. Depois da avaliação, você recebe a explicação das etapas, dos valores e das opções de pagamento, antes de decidir."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Estou com dor. Como falar com a clínica?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Fale com a equipe pelo WhatsApp (11) 96638-5267. Ela verifica a disponibilidade de atendimento e orienta o próximo passo. Atendemos de segunda a sexta, das 9h às 18h, e sábado, das 9h às 13h."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Onde fica a AKO ODONTO?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Na Rua Tobias Asser, 12, Jardim Santa Terezinha, na região de Itaquera e Guaianases, São Paulo. É o mesmo endereço onde recebemos famílias do bairro desde 1995."
+                }
+              }
+            ]
           }
         ]
       }

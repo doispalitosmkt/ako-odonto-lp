@@ -28,7 +28,7 @@ npm run build
 npm run deploy:check
 ```
 
-O build apenas copia `index.html`, `assets/`, `css/` e `js/` para `dist/`. Arquivos de configuração, README e pasta Git não são publicados. Credenciais ficam nas configurações de build da Cloudflare, nunca nos arquivos da LP.
+O build apenas copia `index.html`, `robots.txt`, `sitemap.xml`, `llms.txt`, `assets/`, `css/` e `js/` para `dist/`. Ao mudar o FAQ ou os serviços, atualize também o JSON-LD no `index.html` e o `llms.txt`. Arquivos de configuração, README e pasta Git não são publicados. Credenciais ficam nas configurações de build da Cloudflare, nunca nos arquivos da LP.
 
 ## Compartilhamento social
 
